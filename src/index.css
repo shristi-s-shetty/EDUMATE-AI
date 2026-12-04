@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@layer base {
+  body {
+    background-color: #F8F9FF;
+    color: #0B1C30;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid #4214CF;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm;
+  }
+
+  .grid-2 {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-gutter-lg;
+  }
+
+  .grid-3 {
+    @apply grid grid-cols-1 md:grid-cols-3 gap-gutter-lg;
+  }
+
+  .grid-4 {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg cursor-pointer hover:bg-light-surface-container-low disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply bg-light-primary border-light-primary text-light-on-primary shadow-sm hover:opacity-90;
+  }
+
+  .btn-success {
+    @apply bg-success border-success text-on-success shadow-sm hover:opacity-90;
+  }
+
+  .btn-danger {
+    @apply bg-light-error border-light-error text-light-on-error shadow-sm hover:opacity-90;
+  }
+
+  .btn-sm {
+    @apply px-gutter-sm py-gutter-xs text-label-md;
+  }
+
+  .form-group {
+    @apply flex flex-col gap-gutter-xs mb-gutter-md;
+  }
+
+  .form-label {
+    @apply font-label text-label-md text-light-on-surface;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    @apply w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary;
+  }
+
+  .textarea {
+    @apply min-h-[90px];
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full font-label text-label-sm capitalize;
+  }
+
+  .badge-draft {
+    @apply bg-lavender-tint text-on-lavender-tint;
+  }
+
+  .badge-approved {
+    @apply bg-blue-tint text-on-blue-tint;
+  }
+
+  .badge-published {
+    @apply bg-success-container text-on-success-container;
+  }
+
+  .badge-archived {
+    @apply bg-light-surface-container text-light-on-surface-variant;
+  }
+
+  .badge-danger {
+    @apply bg-light-error-container text-light-on-error-container;
+  }
+
+  .banner {
+    @apply p-gutter-md rounded-md font-body text-body-sm flex items-center justify-between gap-gutter-md;
+  }
+
+  .banner-info {
+    @apply bg-blue-tint text-on-blue-tint border border-light-outline-variant;
+  }
+
+  .banner-warning {
+    @apply bg-warning-container text-on-warning-container border border-warning/30;
+  }
+
+  .banner-error {
+    @apply bg-light-error-container text-light-on-error-container border border-light-error/30;
+  }
+
+  .banner-success {
+    @apply bg-success-container text-on-success-container border border-success/30;
+  }
+
+  .tabs {
+    @apply flex gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm flex-wrap;
+  }
+
+  .tab-btn {
+    @apply px-gutter-md py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface;
+  }
+
+  .tab-btn.active {
+    @apply bg-lavender-tint text-on-lavender-tint;
+  }
+
+  .table-wrap {
+    @apply w-full overflow-x-auto;
+  }
+
+  .table-wrap table {
+    @apply w-full text-left border-collapse text-body-sm;
+  }
+
+  .table-wrap th {
+    @apply px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-md text-light-on-surface-variant;
+  }
+
+  .table-wrap td {
+    @apply px-gutter-md py-gutter-md border-b border-light-outline-variant;
+  }
+
+  .ai-drawer {
+    @apply w-full xl:w-96 shrink-0 bg-light-surface-container-lowest border-l border-light-outline-variant shadow-md flex flex-col h-screen sticky top-0 z-30;
+  }
+
+  .ai-messages {
+    @apply flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md bg-light-surface-container-low/50;
+  }
+
+  .ai-bubble {
+    @apply p-gutter-sm rounded-lg text-body-sm whitespace-pre-wrap;
+  }
+
+  .ai-bubble.user {
+    @apply bg-light-primary text-light-on-primary self-end max-w-[85%];
+  }
+
+  .ai-bubble.assistant {
+    @apply bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface self-start max-w-[92%] shadow-sm;
+  }
+}
